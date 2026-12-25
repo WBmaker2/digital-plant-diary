@@ -12,7 +12,7 @@
 
 ## Current Context
 
-- Workspace: `/Users/kimhongnyeon/Dev/codex/digital-plant-diary`
+- Workspace: `~/Dev/codex/digital-plant-diary`
 - Current state: empty directory, not a git repository.
 - Product language: Korean UI, classroom-oriented copy.
 - Primary user flow: 학생이 날짜, 식물 키(cm), 관찰 메모, 선택 사진을 입력한다. 앱은 기록을 Local Storage에 저장하고, 키 변화를 꺾은선 그래프로 보여 주며, 기록을 포스트잇형 카드 타임라인으로 쌓는다.
